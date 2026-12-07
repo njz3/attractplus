@@ -386,6 +386,7 @@ FeSettings::FeSettings( const std::string &config_path ):
 	m_clone_index( -1 ),
 	m_joy_thresh( 75 ),
 	m_mouse_thresh( 10 ),
+	m_background_joystick( true ),
 	m_current_search_index( 0 ),
 	m_custom_languages( false ),
 	m_displays_menu_exit( true ),
@@ -602,6 +603,7 @@ const char *FeSettings::configSettingStrings[] =
 	"confirm_exit",
 	"mouse_threshold",
 	"joystick_threshold",
+	"background_joystick",
 	"window_mode",
 	"screen_rotation",
 	"aspect_ratio",
@@ -3633,6 +3635,7 @@ const std::string FeSettings::get_info( int index ) const
 	case MultiMon:
 	case SmoothImages:
 	case MoveMouseOnLaunch:
+	case BackgroundJoystick:
 	case ScrapeSnaps:
 	case ScrapeMarquees:
 	case ScrapeFlyers:
@@ -3698,6 +3701,8 @@ bool FeSettings::get_info_bool( int index ) const
 		return m_smooth_images;
 	case MoveMouseOnLaunch:
 		return m_move_mouse_on_launch;
+	case BackgroundJoystick:
+		return m_background_joystick;
 	case ScrapeSnaps:
 		return m_scrape_snaps;
 	case ScrapeMarquees:
@@ -3924,6 +3929,10 @@ bool FeSettings::set_info( int index, const std::string &value )
 
 	case MoveMouseOnLaunch:
 		m_move_mouse_on_launch = config_str_to_bool( value );
+		break;
+
+	case BackgroundJoystick:
+		m_background_joystick = config_str_to_bool( value );
 		break;
 
 	case ScrapeSnaps:

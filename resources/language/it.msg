@@ -99,6 +99,7 @@ Mouse Threshold;Soglia del mouse
 Overview;Panoramica
 Plugins;Plugin
 Power Saving;Risparmio energetico
+Background Joystick;Joystick in background
 Remove Input;Eliminare il controllo
 Reverse Order;Ordine inverso
 Rule;Regola
@@ -525,6 +526,7 @@ _help_misc_language;Seleziona la lingua dell'interfaccia di Attract-Mode Plus
 _help_misc_layout_preview;Mostra immediatamente le modifiche alla configurazione del layout
 _help_misc_multiple_monitors;Abilita l'utilizzo di monitor multipli
 _help_misc_power_saving;Aiuta a risparmiare energia ridisegnando lo schermo solo quando necessario. Può causare interruzioni nell'animazione su alcuni layout o blocchi su Linux
+_help_misc_background_joystick;Legge i joystick e gli altri controller anche quando un'altra finestra è in primo piano (ad esempio un gioco ancora in esecuzione). Disattiva perché agiscano in Attract-Mode Plus solo quando la sua finestra è in primo piano
 _help_misc_quick_menu;Imposta se i menu possono essere aperti e chiusi con lo stesso pulsante. Permette anche di passare da un menu all'altro senza doverli prima chiudere
 _help_misc_screen_rotation;Imposta la rotazione di base dello schermo
 _help_misc_startup_mode;Configura come si deve comportare Attract-Mode Plus quando viene eseguito

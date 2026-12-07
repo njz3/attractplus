@@ -99,6 +99,7 @@ Mouse Threshold;마우스 민감도
 Overview;설명
 Plugins;플러그인
 Power Saving;절전
+Background Joystick;백그라운드 조이스틱
 Remove Input;입력 삭제
 Reverse Order;역순
 Rule;규칙
@@ -525,6 +526,7 @@ _help_misc_language;언어를 설정합니다
 _help_misc_layout_preview;레이아웃 구성 변경 사항을 즉시 표시합니다.
 _help_misc_multiple_monitors;다중 모니터 환경을 사용할 지 여부를 설정합니다
 _help_misc_power_saving;필요한 경우에만 화면을 다시 그려 전력을 절약합니다. 일부 레이아웃에서는 애니메이션이 끊기거나 Linux에서 정지될 수 있습니다.
+_help_misc_background_joystick;다른 창이 앞에 있을 때 (예: 아직 실행 중인 게임) 에도 조이스틱과 기타 컨트롤러를 읽습니다. 끄면 Attract-Mode Plus 창이 앞에 있을 때만 작동합니다
 _help_misc_quick_menu;같은 버튼을 사용하여 메뉴를 열고 닫을 수 있는지 여부를 설정합니다. 또한, 메뉴를 먼저 닫지 않고도 메뉴 간 전환이 가능합니다
 _help_misc_screen_rotation;화면의 기본 회전을 설정합니다.
 _help_misc_startup_mode;프로그램이 처음 실행될 때 무엇을 해야하는 지를 설정합니다

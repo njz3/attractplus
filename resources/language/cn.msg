@@ -99,6 +99,7 @@ Mouse Threshold;鼠标的阈值
 Overview;概览
 Plugins;插件
 Power Saving;省电模式
+Background Joystick;后台读取操纵杆
 Remove Input;移除-设置按键
 Reverse Order;反向播放
 Rule;规则
@@ -525,6 +526,7 @@ _help_misc_language;选择 Attract-Mode Plus 用户界面中使用的语言
 _help_misc_layout_preview;立即显示布局配置更改
 _help_misc_multiple_monitors;启用 Attract-Mode Plus 的多显示器功能。将此项设置为“否”可能会减少启动游戏时的屏幕闪烁。
 _help_misc_power_saving;仅在必要时重绘屏幕, 从而帮助节省电量。在某些布局上可能会导致动画卡顿, 或在 Linux 系统上导致系统冻结
+_help_misc_background_joystick;即使其他窗口位于前台 (例如仍在运行的游戏), 也读取操纵杆和其他控制器。关闭后, 仅当 Attract-Mode Plus 窗口位于前台时它们才会生效
 _help_misc_quick_menu;设置是否可以使用同一个按钮打开和关闭菜单。还允许在菜单之间切换, 无需先关闭菜单。
 _help_misc_screen_rotation;设置屏幕的基本旋转角度
 _help_misc_startup_mode;设置 Attract-Mode Plus 首次启动时应执行的操作

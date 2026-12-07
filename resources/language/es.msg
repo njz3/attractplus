@@ -99,6 +99,7 @@ Mouse Threshold;Umbral del ratón
 Overview;Resumen
 Plugins;Complementos
 Power Saving;Ahorro de energía
+Background Joystick;Palanca en segundo plano
 Remove Input;Eliminar control
 Reverse Order;Orden inverso
 Rule;Regla
@@ -525,6 +526,7 @@ _help_misc_language;Selecciona el idioma de la interfaz de usuario de Attract-Mo
 _help_misc_layout_preview;Mostrar los cambios de configuración de la interfaz inmediatamente
 _help_misc_multiple_monitors;Habilita el uso de múltiples monitores mediante Attract-Mode Plus. Configurar esto en "No" puede reducir el parpadeo de la pantalla al iniciar juegos.
 _help_misc_power_saving;Ayuda a ahorrar energía al redibujar la pantalla solo cuando es necesario. Puede causar interrupciones en la animación en algunos diseños o congelamiento en Linux
+_help_misc_background_joystick;Lee las palancas y otros mandos incluso cuando otra ventana está en primer plano (por ejemplo, un juego que sigue en ejecución). Desactívalo para que solo actúen en Attract-Mode Plus cuando su ventana esté en primer plano
 _help_misc_quick_menu;Establece si los menús se pueden abrir y cerrar con el mismo botón. También permite cambiar entre menús sin tener que cerrarlos primero
 _help_misc_screen_rotation;Establece la rotación base de la pantalla.
 _help_misc_startup_mode;Establece qué debe suceder cuando Attract-Mode Plus se inicia por primera vez.

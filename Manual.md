@@ -93,6 +93,8 @@ The inputs used to control Attract-Mode Plus can be configured from from the `Co
 | Tab or Escape+Up  | Button B+Up       | Configure               |
 | Escape+Down       | Button B+Down     | Game Options            |
 
+The keyboard only acts in Attract-Mode Plus while its window is in front. Joysticks and other controllers are read even when another window is in front, such as a game that is still running. To stop that, turn off Configure > Settings > `Background Joystick` (`background_joystick no` in the `general` section of `attract.cfg`): controller input is then ignored while another window is in front. The emulator `exit_hotkey` and `pause_hotkey` still work during a game.
+
 ### Filters
 
 Filters are used to control what games are shown, how they are sorted, and how many are displayed. They can be added to a Display in `Configure > Displays > Display Options > Add Filter`. Filters use list of `rules` and `exceptions` that the frontend steps through, in order, to determine whether or not to list a game. If a game does not match a `rule`, then it is not shown. If a game matches to an `exception`, then it gets listed no matter what (ignoring the rest of the rules in the filter). In other words, in order to be listed, a game has to match _all_ the rules or _just one_ of the exceptions configured for the filter.

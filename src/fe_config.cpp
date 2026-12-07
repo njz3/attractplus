@@ -1849,6 +1849,7 @@ void FeMiscMenu::get_options( FeConfigContext &ctx )
 	ctx.add_opt( Opt::TOGGLE, _( "Menu Toggle" ), ctx.fe_settings.get_info_bool( FeSettings::QuickMenu ), _( "_help_misc_quick_menu" ) );
 	ctx.add_opt( Opt::TOGGLE, _( "Layout Preview" ), ctx.fe_settings.get_info_bool( FeSettings::LayoutPreview ), _( "_help_misc_layout_preview" ) );
 	ctx.add_opt( Opt::TOGGLE, _( "Power Saving" ), ctx.fe_settings.get_info_bool( FeSettings::PowerSaving ), _( "_help_misc_power_saving" ) );
+	ctx.add_opt( Opt::TOGGLE, _( "Background Joystick" ), ctx.fe_settings.get_info_bool( FeSettings::BackgroundJoystick ), _( "_help_misc_background_joystick" ) );
 
 #ifdef SFML_SYSTEM_WINDOWS
 	ctx.add_opt( Opt::TOGGLE, _( "Hide Console" ), ctx.fe_settings.get_hide_console(), _( "_help_misc_hide_console" ) );
@@ -1892,6 +1893,7 @@ bool FeMiscMenu::save( FeConfigContext &ctx )
 	ctx.fe_settings.set_info( FeSettings::QuickMenu, ctx.opt_list[i++].get_bool() );
 	ctx.fe_settings.set_info( FeSettings::LayoutPreview, ctx.opt_list[i++].get_bool() );
 	ctx.fe_settings.set_info( FeSettings::PowerSaving, ctx.opt_list[i++].get_bool() );
+	ctx.fe_settings.set_info( FeSettings::BackgroundJoystick, ctx.opt_list[i++].get_bool() );
 #ifdef SFML_SYSTEM_WINDOWS
 	ctx.fe_settings.set_info( FeSettings::HideConsole, ctx.opt_list[i++].get_bool() );
 #endif

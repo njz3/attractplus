@@ -99,6 +99,7 @@ Mouse Threshold;マウスの感度
 Overview;概要
 Plugins;プラグイン
 Power Saving;省電力
+Background Joystick;バックグラウンドのジョイスティック
 Remove Input;キー削除
 Reverse Order;逆順
 Rule;ルール
@@ -525,6 +526,7 @@ _help_misc_language;言語を設定します
 _help_misc_layout_preview;レイアウト設定の変更をすぐに表示します
 _help_misc_multiple_monitors;Attract-Mode Plus でマルチモニターの使用を有効にします。これを「いいえ」に設定すると、ゲーム起動時の画面のちらつきが軽減される可能性があります
 _help_misc_power_saving;必要な場合にのみ画面を再描画することで電力を節約します。一部のレイアウトではアニメーションが途切れたり、Linux ではフリーズしたりする可能性があります
+_help_misc_background_joystick;他のウィンドウが前面にあるとき (実行中のゲームなど) もジョイスティックやその他のコントローラーを読み取ります。オフにすると、Attract-Mode Plus のウィンドウが前面にあるときだけ反応します
 _help_misc_quick_menu;同じボタンでメニューを開いたり閉じたりできるかどうかを設定します。また、メニューを閉じなくてもメニューを切り替えることができます
 _help_misc_screen_rotation;画面の基本回転を設定します。
 _help_misc_startup_mode;Attract-Mode Plus の初回起動時の動作を設定します

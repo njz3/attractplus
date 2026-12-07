@@ -99,6 +99,7 @@ Mouse Threshold;Seuil de la souris
 Overview;Aperçu
 Plugins;Plugins
 Power Saving;Économie d'énergie
+Background Joystick;Manettes en arrière-plan
 Remove Input;Enlever le contrôle
 Reverse Order;Ordre inverse
 Rule;Règle
@@ -525,6 +526,7 @@ _help_misc_language;Sélectionner la langue
 _help_misc_layout_preview;Afficher immédiatement les modifications de configuration de la disposition.
 _help_misc_multiple_monitors;Activer l'utilisation de plusieurs écrans avec Attract-Mode Plus. Désactiver cette option peut réduire le scintillement de l'écran lors du lancement de jeux.
 _help_misc_power_saving;Permet d'économiser de l'énergie en ne redessinant l'écran que lorsque cela est nécessaire. Peut entraîner des saccades d'animation sur certaines dispositions, ou un blocage sous Linux.
+_help_misc_background_joystick;Lit les joysticks et autres manettes même quand une autre fenêtre est au premier plan (par exemple un jeu encore en cours). Désactiver pour qu'ils n'agissent dans Attract-Mode Plus que lorsque sa fenêtre est au premier plan
 _help_misc_quick_menu;Permet d'ouvrir et de fermer les menus avec le même bouton. Permet également de passer d'un menu à l'autre sans avoir à les fermer au préalable
 _help_misc_screen_rotation;Définir la rotation de base de l'écran
 _help_misc_startup_mode;Définir l'action à effectuer au premier démarrage d'Attract-Mode Plus

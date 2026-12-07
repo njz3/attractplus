@@ -99,6 +99,7 @@ Mouse Threshold;Mouse Threshold
 Overview;Overview
 Plugins;Plugins
 Power Saving;Power Saving
+Background Joystick;Background Joystick
 Remove Input;Remove Input
 Reverse Order;Reverse Order
 Rule;Rule
@@ -525,6 +526,7 @@ _help_misc_language;Select the language to use in Attract-Mode Plus's user inter
 _help_misc_layout_preview;Show layout configuration changes immediately
 _help_misc_multiple_monitors;Enable the use of multiple monitors by Attract-Mode Plus.  Setting this to "No" may reduce screen flicker when launching games
 _help_misc_power_saving;Helps to save power by only redrawing the screen when it's necessary. May cause animation stuttering on some layouts, or freezing on Linux
+_help_misc_background_joystick;Read the joysticks and other controllers even when another window is in front (such as a game that is still running). Turn off so that they only act in Attract-Mode Plus while its window is in front
 _help_misc_quick_menu;Set whether menus can be opened and closed using the same button.  Also enables switching between menus without having to close them first
 _help_misc_screen_rotation;Set the base rotation of the screen
 _help_misc_startup_mode;Set what should happen when Attract-Mode Plus first starts up

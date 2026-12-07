@@ -158,6 +158,7 @@ public:
 		ConfirmExit,
 		MouseThreshold,
 		JoystickThreshold,
+		BackgroundJoystick,
 		WindowMode,
 		ScreenRotation,
 		AspectRatio,
@@ -265,6 +266,7 @@ private:
 	int m_clone_index; // >= 0 if a clone group is being shown, otherwise -1
 	int m_joy_thresh;		// [1..100], 100=least sensitive
 	int m_mouse_thresh;	// [1..100], 100=least sensitive
+	bool m_background_joystick; // read the joysticks while another window is in front
 	int m_current_search_index; // used when custom searching
 	bool m_custom_languages;
 	bool m_displays_menu_exit;

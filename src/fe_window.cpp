@@ -863,5 +863,23 @@ const std::optional<sf::Event> FeWindow::pollEvent()
 	}
 #endif
 
-	return m_window->pollEvent();
+	//
+	// SFML reads the joysticks whatever window has the focus, unlike the keyboard.
+	// With background_joystick off, drop their input while another window is in
+	// front (such as a game that is still running).
+	//
+	const bool drop_joystick = !m_fes.get_info_bool( FeSettings::BackgroundJoystick )
+		&& !m_window->hasFocus();
+
+	while ( const std::optional ev = m_window->pollEvent() )
+	{
+		if ( drop_joystick && ( ev->is<sf::Event::JoystickButtonPressed>()
+				|| ev->is<sf::Event::JoystickButtonReleased>()
+				|| ev->is<sf::Event::JoystickMoved>() ))
+			continue;
+
+		return ev;
+	}
+
+	return std::nullopt;
 }

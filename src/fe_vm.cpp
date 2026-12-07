@@ -3251,7 +3251,15 @@ float FeVM::cb_get_input_pos( const char *input )
 		return mouse_x ? pos.x : pos.y;
 	}
 
-	return FeInputSingle( input ).get_current_pos( fev->m_window );
+	FeInputSingle single( input );
+
+	// Joystick axes read as centred while another window is in front, unless background_joystick is on
+	if (( single.get_type() >= FeInputSingle::Joystick0 )
+			&& !fev->m_feSettings->get_info_bool( FeSettings::BackgroundJoystick )
+			&& !fev->m_window.hasFocus() )
+		return 0.0f;
+
+	return single.get_current_pos( fev->m_window );
 }
 
 // return false if file not found

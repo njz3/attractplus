@@ -99,6 +99,7 @@ Mouse Threshold;Schwellwert Maus
 Overview;Übersicht
 Plugins;Plugins
 Power Saving;Energiesparmodus
+Background Joystick;Joystick im Hintergrund
 Remove Input;Steuerung löschen
 Reverse Order;Reihenfolge umkehren
 Rule;Regel
@@ -525,6 +526,7 @@ _help_misc_language;Wähle die Sprache in der Attract-Mode Plus angezeigt wird
 _help_misc_layout_preview;Zeigen Sie Änderungen an der Layoutkonfiguration sofort an
 _help_misc_multiple_monitors;Wähle ob Attract-Mode Plus mehrere Monitore verwendet. Ist "No" gewählt, kann das Flackern beim Start einiger Spiele reduzieren
 _help_misc_power_saving;Hilft, Energie zu sparen, indem der Bildschirm nur bei Bedarf neu gezeichnet wird. Kann auf manchen Layouts zu Animationsruckeln oder unter Linux zum Einfrieren führen.
+_help_misc_background_joystick;Liest Joysticks und andere Controller auch dann, wenn ein anderes Fenster im Vordergrund ist (z. B. ein noch laufendes Spiel). Deaktivieren, damit sie nur in Attract-Mode Plus wirken, solange dessen Fenster im Vordergrund ist
 _help_misc_quick_menu;Legt fest, ob Menüs mit derselben Taste geöffnet und geschlossen werden können. Ermöglicht außerdem das Wechseln zwischen Menüs, ohne diese vorher schließen zu müssen
 _help_misc_screen_rotation;Bildschirmrotation einstellen
 _help_misc_startup_mode;Wähle, was passieren soll, wenn Attract-Mode Plus das erste Mal startet
