@@ -417,6 +417,9 @@ void FeWindow::initial_create()
 	// which has the extended size by 1 pixel in each direction to stop Windows
 	// from treating it as exclusive borderless.
 	//
+	// It is only shown while a game runs (see run()).  Left visible behind our window, it could
+	// end up in front of it with the focus, leaving a black screen that ignores the controls.
+	//
 	if ( m_win_mode == FeSettings::Fullscreen )
 	{
 		m_blackout.create( sf::VideoMode({ 16, 16 }, 24 ), "", sf::Style::None );
@@ -490,6 +493,11 @@ void FeWindow::initial_create()
 #if defined(SFML_SYSTEM_WINDOWS)
 	HWND hwnd = static_cast<HWND>( m_window->getNativeHandle() );
 	set_win32_foreground_window( hwnd, m_fes.get_window_topmost() ? HWND_TOPMOST : HWND_TOP );
+
+	// Our window now covers the screen: hide the blackout window until a game is launched.
+	// (Also hides one left from a previous Fullscreen mode.)
+	if ( m_blackout.isOpen() )
+		m_blackout.setVisible( false );
 
 	// Enable dark mode titlebar on Windows
 	BOOL value = TRUE;
@@ -609,9 +617,22 @@ bool FeWindow::run()
 #if defined(SFML_SYSTEM_WINDOWS)
 	if ( m_win_mode == FeSettings::Fullscreen )
 	{
+		// Show the blackout window just behind ours without activating it,
+		// and paint it black while it is still covered.
+		SetWindowPos( m_blackout.getNativeHandle(), m_window->getNativeHandle(), 0, 0, 0, 0,
+			SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_SHOWWINDOW );
+		m_blackout.clear();
+		m_blackout.display();
+
 		set_win32_foreground_window( m_window->getNativeHandle(), HWND_BOTTOM );
+		m_blackout.clear();
 		m_blackout.display();
 		m_window->setVisible( false );
+
+		// Placed behind our window while it was topmost (window_topmost), the blackout
+		// window became topmost too: it must not stay above the game.
+		SetWindowPos( m_blackout.getNativeHandle(), HWND_NOTOPMOST, 0, 0, 0, 0,
+			SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE );
 		set_win32_foreground_window( m_blackout.getNativeHandle(), HWND_TOP );
 	}
 	else
@@ -750,9 +771,17 @@ bool FeWindow::run()
 			display();
 		}
 		set_win32_foreground_window( m_window->getNativeHandle(), HWND_TOP );
+
+		// Hide the blackout window again, so that it cannot stay or come back
+		// in front of our window.
+		m_blackout.setVisible( false );
 	}
 	else
 		set_win32_foreground_window( m_window->getNativeHandle(), HWND_TOP );
+
+	if ( !hasFocus() )
+		FeLog() << " ! Did not get the focus back after the game, foreground window: "
+			<< get_focus_process() << std::endl;
 #endif
 
 	if ( !windowed && m_fes.get_info_bool( FeSettings::MoveMouseOnLaunch ) )
